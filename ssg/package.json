@@ -1,0 +1,17 @@
+{
+  "name": "ssg",
+  "version": "1.0.0",
+  "description": "SSG render mode demo",
+  "license": "ISC",
+  "author": "@alexdevero",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  }
+}
